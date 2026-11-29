@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 378,
       "digest": "sha256:554a7922411791aaba9cf8f87243fdcabcb7b705e067afe2f5f0045b0e41a088",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-28T06:44:10Z",
       "updated_at": "2026-11-28T06:44:10Z",
       "browser_download_url": "https://github.com/kiki-ki/go-qo/releases/download/v0.5.3/qo_0.5.3_checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 4213306,
       "digest": "sha256:19bd745473ffba9b6185433b1486337fcf58b938d3bab7b058597e1435fb0841",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-28T06:44:09Z",
       "updated_at": "2026-11-28T06:44:09Z",
       "browser_download_url": "https://github.com/kiki-ki/go-qo/releases/download/v0.5.3/qo_0.5.3_darwin_amd64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3961559,
       "digest": "sha256:82d0ead267cd97cde35437b40cc5ed1774e3d22b0937663e89191a883391b35f",
-      "download_count": 1,
+      "download_count": 9,
       "created_at": "2026-11-28T06:44:09Z",
       "updated_at": "2026-11-28T06:44:09Z",
       "browser_download_url": "https://github.com/kiki-ki/go-qo/releases/download/v0.5.3/qo_0.5.3_darwin_arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 4247071,
       "digest": "sha256:ca033e42fa362649c86355311abd537eed9790f94e5fb762cebc29a1343dcd0e",
-      "download_count": 1,
+      "download_count": 11,
       "created_at": "2026-11-28T06:44:09Z",
       "updated_at": "2026-11-28T06:44:09Z",
       "browser_download_url": "https://github.com/kiki-ki/go-qo/releases/download/v0.5.3/qo_0.5.3_linux_amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 3906353,
       "digest": "sha256:37c409beb44203c374ce2d0ef49323bf86e9f497a40772963ca0de60c1bf9ed5",
-      "download_count": 1,
+      "download_count": 6,
       "created_at": "2026-11-28T06:44:09Z",
       "updated_at": "2026-11-28T06:44:09Z",
       "browser_download_url": "https://github.com/kiki-ki/go-qo/releases/download/v0.5.3/qo_0.5.3_linux_arm64.tar.gz"
