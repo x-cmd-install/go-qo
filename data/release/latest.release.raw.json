@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 4247071,
       "digest": "sha256:ca033e42fa362649c86355311abd537eed9790f94e5fb762cebc29a1343dcd0e",
-      "download_count": 31,
+      "download_count": 34,
       "created_at": "2026-11-28T06:44:09Z",
       "updated_at": "2026-11-28T06:44:09Z",
       "browser_download_url": "https://github.com/kiki-ki/go-qo/releases/download/v0.5.3/qo_0.5.3_linux_amd64.tar.gz"
