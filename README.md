@@ -47,12 +47,12 @@ Total: **5,927** lines of code across **47** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 17 | 0 | 0 | 1 | 17 |
-| last60d | 2026-10-09 | 2 | 25 | 1 | 1 | 2 | 24 |
-| 90d | 2026-09-09 | 4 | 40 | 1 | 8 | 2 | 52 |
-| last180d | 2026-06-11 | 5 | 50 | 1 | 8 | 2 | 61 |
-| 360d | 2025-12-13 | 9 | 77 | 1 | 10 | 4 | 95 |
-| last720d | 2024-12-18 | 23 | 102 | 1 | 12 | 6 | 282 |
+| 30d | 2026-11-09 | 1 | 17 | 0 | 0 | 1 | 17 |
+| last60d | 2026-10-10 | 2 | 24 | 0 | 1 | 2 | 24 |
+| 90d | 2026-09-10 | 4 | 40 | 1 | 8 | 2 | 52 |
+| last180d | 2026-06-12 | 5 | 50 | 1 | 8 | 2 | 61 |
+| 360d | 2025-12-14 | 9 | 77 | 1 | 10 | 4 | 95 |
+| last720d | 2024-12-19 | 23 | 102 | 1 | 12 | 6 | 282 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for go-qo lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:15:32Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:18:25Z._
