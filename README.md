@@ -32,7 +32,7 @@ Total: **5,927** lines of code across **47** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.5.3` (2026-11-28)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-12
 - **Assets in release**: 5
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **5,927** lines of code across **47** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 102 · **Open PRs**: 1 · **Closed issues**: 12 · **Open issues**: 6 · **Commits**: 282
+- **Releases**: 23 · **Merged PRs**: 104 · **Open PRs**: 2 · **Closed issues**: 12 · **Open issues**: 6 · **Commits**: 284
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 17 | 0 | 0 | 1 | 17 |
-| last60d | 2026-10-12 | 2 | 24 | 0 | 1 | 2 | 24 |
-| 90d | 2026-09-12 | 4 | 40 | 1 | 8 | 2 | 52 |
-| last180d | 2026-06-14 | 5 | 49 | 1 | 8 | 2 | 61 |
-| 360d | 2025-12-16 | 9 | 77 | 1 | 10 | 4 | 95 |
-| last720d | 2024-12-21 | 23 | 102 | 1 | 12 | 6 | 282 |
+| 30d | 2026-11-12 | 1 | 19 | 1 | 0 | 1 | 19 |
+| last60d | 2026-10-13 | 2 | 26 | 1 | 1 | 2 | 26 |
+| 90d | 2026-09-13 | 4 | 42 | 2 | 8 | 2 | 54 |
+| last180d | 2026-06-15 | 5 | 51 | 2 | 8 | 2 | 63 |
+| 360d | 2025-12-17 | 9 | 79 | 2 | 10 | 4 | 97 |
+| last720d | 2024-12-22 | 23 | 104 | 2 | 12 | 6 | 284 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for go-qo lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:19:43Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:45:50Z._
