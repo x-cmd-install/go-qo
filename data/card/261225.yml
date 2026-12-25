@@ -1,0 +1,122 @@
+about:
+  description: "qo is an interactive TUI tool to query JSON and CSV using SQL."
+  license: MIT
+  homepage: 
+  head: 26ce8fe
+  archived: false
+  latestVersion: "v1.0.0"
+  latestRelease: "v1.0.0"
+  latestPrerelease: ""
+  collectedAt: 2026-12-25T05:56:36Z
+timeline:
+  created: 2025-11-25
+  lastCommit: 2026-12-24
+  lastVersion: 2026-12-24
+  lastRelease: 2026-12-24
+  lastPrerelease: 
+popularity:
+  star: 408
+  watcher: 0
+  fork: 9
+  release: 24
+  contributor: 7
+  pullRequest: 123
+  issue: 18
+language:
+  Go: 167944
+  Shell: 2040
+  Makefile: 1898
+totalBytes: 171882
+recent:
+  last30d:
+    since: 2026-11-25
+    release: 2
+    mergedPR: 22
+    openPR: 0
+    closedIssue: 0
+    openIssue: 1
+    commit: 23
+  last60d:
+    since: 2026-10-26
+    release: 3
+    mergedPR: 33
+    openPR: 0
+    closedIssue: 1
+    openIssue: 2
+    commit: 33
+  last90d:
+    since: 2026-09-26
+    release: 4
+    mergedPR: 39
+    openPR: 1
+    closedIssue: 1
+    openIssue: 2
+    commit: 40
+  last180d:
+    since: 2026-06-28
+    release: 5
+    mergedPR: 57
+    openPR: 1
+    closedIssue: 8
+    openIssue: 2
+    commit: 69
+  last360d:
+    since: 2025-12-30
+    release: 10
+    mergedPR: 84
+    openPR: 1
+    closedIssue: 11
+    openIssue: 3
+    commit: 100
+  last720d:
+    since: 2025-01-04
+    release: 24
+    mergedPR: 112
+    openPR: 1
+    closedIssue: 13
+    openIssue: 5
+    commit: 292
+total:
+  release: 24
+  mergedPR: 112
+  openPR: 1
+  closedIssue: 13
+  openIssue: 5
+  commit: 292
+---
+path: /home/runner/.x-repo/github.com/kiki-ki/go-qo
+collectedAt: 2026-12-25T05:56:37Z
+loc:
+  Go:
+    code: 5097
+    comments: 275
+    blanks: 698
+    files: 35
+  Json:
+    code: 1483
+    comments: 0
+    blanks: 0
+    files: 10
+  Sh:
+    code: 57
+    comments: 12
+    blanks: 14
+    files: 1
+  Makefile:
+    code: 52
+    comments: 0
+    blanks: 16
+    files: 1
+  Markdown:
+    code: 0
+    comments: 102
+    blanks: 52
+    files: 2
+total:
+  code: 6715
+  comments: 400
+  blanks: 786
+  files: 49
+---
+
+---
