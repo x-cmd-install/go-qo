@@ -14,15 +14,15 @@ x install go-qo
 
 ## Code insight
 
-Total: **5,927** lines of code across **47** files in the top 5 languages.
+Total: **6,689** lines of code across **49** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 4,337 | 267 | 632 | 32 |
-| Json | 1,481 | 0 | 0 | 11 |
+| Go | 5,097 | 275 | 698 | 35 |
+| Json | 1,483 | 0 | 0 | 10 |
 | Sh | 57 | 12 | 14 | 1 |
 | Makefile | 52 | 0 | 16 | 1 |
-| Markdown | 0 | 100 | 51 | 2 |
+| Markdown | 0 | 102 | 52 | 2 |
 
 ## Source
 
@@ -31,38 +31,38 @@ Total: **5,927** lines of code across **47** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.5.3` (2026-11-28)
-- **Last commit**: 2026-12-12
+- **Latest**: `v1.0.0` (2026-12-24)
+- **Last commit**: 2026-12-24
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 407 · **Forks**: 9 · **Open issues**: 18 · **Contributors**: 6
+- **Stars**: 408 · **Forks**: 9 · **Open issues**: 18 · **Contributors**: 7
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 104 · **Open PRs**: 4 · **Closed issues**: 12 · **Open issues**: 6 · **Commits**: 284
+- **Releases**: 24 · **Merged PRs**: 112 · **Open PRs**: 1 · **Closed issues**: 13 · **Open issues**: 5 · **Commits**: 292
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 15 | 3 | 0 | 1 | 15 |
-| last60d | 2026-10-25 | 2 | 25 | 3 | 1 | 2 | 25 |
-| 90d | 2026-09-25 | 3 | 31 | 4 | 1 | 2 | 32 |
-| last180d | 2026-06-27 | 5 | 49 | 4 | 8 | 2 | 61 |
-| 360d | 2025-12-29 | 9 | 76 | 4 | 10 | 4 | 92 |
-| last720d | 2025-01-03 | 23 | 104 | 4 | 12 | 6 | 284 |
+| 30d | 2026-11-25 | 2 | 22 | 0 | 0 | 1 | 23 |
+| last60d | 2026-10-26 | 3 | 33 | 0 | 1 | 2 | 33 |
+| 90d | 2026-09-26 | 4 | 39 | 1 | 1 | 2 | 40 |
+| last180d | 2026-06-28 | 5 | 57 | 1 | 8 | 2 | 69 |
+| 360d | 2025-12-30 | 10 | 84 | 1 | 11 | 3 | 100 |
+| last720d | 2025-01-04 | 24 | 112 | 1 | 13 | 5 | 292 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [qo_0.5.3_checksums.txt](https://github.com/kiki-ki/go-qo/releases/download/v0.5.3/qo_0.5.3_checksums.txt) | 378 B | `other` |
-| [qo_0.5.3_darwin_amd64.tar.gz](https://github.com/kiki-ki/go-qo/releases/download/v0.5.3/qo_0.5.3_darwin_amd64.tar.gz) | 4.0 MiB | `native/darwin/x64` |
-| [qo_0.5.3_darwin_arm64.tar.gz](https://github.com/kiki-ki/go-qo/releases/download/v0.5.3/qo_0.5.3_darwin_arm64.tar.gz) | 3.8 MiB | `native/darwin/arm64` |
-| [qo_0.5.3_linux_amd64.tar.gz](https://github.com/kiki-ki/go-qo/releases/download/v0.5.3/qo_0.5.3_linux_amd64.tar.gz) | 4.1 MiB | `native/linux/x64` |
-| [qo_0.5.3_linux_arm64.tar.gz](https://github.com/kiki-ki/go-qo/releases/download/v0.5.3/qo_0.5.3_linux_arm64.tar.gz) | 3.7 MiB | `native/linux/arm64` |
+| [qo_1.0.0_checksums.txt](https://github.com/kiki-ki/go-qo/releases/download/v1.0.0/qo_1.0.0_checksums.txt) | 378 B | `other` |
+| [qo_1.0.0_darwin_amd64.tar.gz](https://github.com/kiki-ki/go-qo/releases/download/v1.0.0/qo_1.0.0_darwin_amd64.tar.gz) | 4.2 MiB | `native/darwin/x64` |
+| [qo_1.0.0_darwin_arm64.tar.gz](https://github.com/kiki-ki/go-qo/releases/download/v1.0.0/qo_1.0.0_darwin_arm64.tar.gz) | 4.0 MiB | `native/darwin/arm64` |
+| [qo_1.0.0_linux_amd64.tar.gz](https://github.com/kiki-ki/go-qo/releases/download/v1.0.0/qo_1.0.0_linux_amd64.tar.gz) | 4.3 MiB | `native/linux/x64` |
+| [qo_1.0.0_linux_arm64.tar.gz](https://github.com/kiki-ki/go-qo/releases/download/v1.0.0/qo_1.0.0_linux_arm64.tar.gz) | 3.9 MiB | `native/linux/arm64` |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for go-qo lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:12:18Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:56:42Z._
