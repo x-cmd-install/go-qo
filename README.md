@@ -14,7 +14,7 @@ x install go-qo
 
 ## Code insight
 
-Total: **6,689** lines of code across **49** files in the top 5 languages.
+Total: **6,689** lines of code across **50** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -22,7 +22,7 @@ Total: **6,689** lines of code across **49** files in the top 5 languages.
 | Json | 1,483 | 0 | 0 | 10 |
 | Sh | 57 | 12 | 14 | 1 |
 | Makefile | 52 | 0 | 16 | 1 |
-| Markdown | 0 | 102 | 52 | 2 |
+| Markdown | 0 | 102 | 56 | 3 |
 
 ## Source
 
@@ -32,27 +32,27 @@ Total: **6,689** lines of code across **49** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.0.0` (2026-12-24)
-- **Last commit**: 2026-12-26
+- **Last commit**: 2026-12-29
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 408 · **Forks**: 9 · **Open issues**: 18 · **Contributors**: 7
+- **Stars**: 408 · **Forks**: 10 · **Open issues**: 18 · **Contributors**: 7
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 113 · **Open PRs**: 2 · **Closed issues**: 13 · **Open issues**: 5 · **Commits**: 293
+- **Releases**: 24 · **Merged PRs**: 116 · **Open PRs**: 3 · **Closed issues**: 13 · **Open issues**: 5 · **Commits**: 296
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 13 | 1 | 0 | 0 | 13 |
-| last60d | 2026-10-30 | 3 | 34 | 1 | 1 | 1 | 29 |
-| 90d | 2026-09-30 | 4 | 40 | 2 | 1 | 2 | 36 |
-| last180d | 2026-07-02 | 5 | 58 | 2 | 8 | 2 | 70 |
-| 360d | 2026-01-03 | 10 | 84 | 2 | 11 | 3 | 100 |
-| last720d | 2025-01-08 | 24 | 113 | 2 | 13 | 5 | 293 |
+| 30d | 2026-11-30 | 1 | 16 | 2 | 0 | 0 | 16 |
+| last60d | 2026-10-31 | 3 | 36 | 2 | 0 | 1 | 32 |
+| 90d | 2026-10-01 | 4 | 43 | 3 | 1 | 2 | 39 |
+| last180d | 2026-07-03 | 5 | 61 | 3 | 8 | 2 | 73 |
+| 360d | 2026-01-04 | 10 | 87 | 3 | 11 | 3 | 103 |
+| last720d | 2025-01-09 | 24 | 116 | 3 | 13 | 5 | 296 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for go-qo lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:07:58Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:16:08Z._
