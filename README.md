@@ -14,11 +14,11 @@ x install go-qo
 
 ## Code insight
 
-Total: **6,689** lines of code across **50** files in the top 5 languages.
+Total: **6,753** lines of code across **50** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 5,097 | 275 | 698 | 35 |
+| Go | 5,161 | 278 | 699 | 35 |
 | Json | 1,483 | 0 | 0 | 10 |
 | Sh | 57 | 12 | 14 | 1 |
 | Makefile | 52 | 0 | 16 | 1 |
@@ -32,27 +32,27 @@ Total: **6,689** lines of code across **50** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.0.0` (2026-12-24)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-31
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 408 · **Forks**: 10 · **Open issues**: 18 · **Contributors**: 7
+- **Stars**: 408 · **Forks**: 10 · **Open issues**: 18 · **Contributors**: 8
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 116 · **Open PRs**: 3 · **Closed issues**: 13 · **Open issues**: 5 · **Commits**: 296
+- **Releases**: 24 · **Merged PRs**: 118 · **Open PRs**: 3 · **Closed issues**: 13 · **Open issues**: 5 · **Commits**: 298
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 16 | 2 | 0 | 0 | 16 |
-| last60d | 2026-10-31 | 3 | 36 | 2 | 0 | 1 | 32 |
-| 90d | 2026-10-01 | 4 | 43 | 3 | 1 | 2 | 39 |
-| last180d | 2026-07-03 | 5 | 61 | 3 | 8 | 2 | 73 |
-| 360d | 2026-01-04 | 10 | 87 | 3 | 11 | 3 | 103 |
-| last720d | 2025-01-09 | 24 | 116 | 3 | 13 | 5 | 296 |
+| 30d | 2026-12-01 | 1 | 18 | 2 | 0 | 0 | 18 |
+| last60d | 2026-11-01 | 3 | 34 | 2 | 0 | 1 | 34 |
+| 90d | 2026-10-02 | 4 | 45 | 3 | 1 | 2 | 41 |
+| last180d | 2026-07-04 | 5 | 63 | 3 | 8 | 2 | 75 |
+| 360d | 2026-01-05 | 10 | 89 | 3 | 11 | 3 | 105 |
+| last720d | 2025-01-10 | 24 | 118 | 3 | 13 | 5 | 298 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for go-qo lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:16:08Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:14:33Z._
