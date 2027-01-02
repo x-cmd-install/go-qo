@@ -2,25 +2,25 @@ about:
   description: "qo is an interactive TUI tool to query JSON and CSV using SQL."
   license: MIT
   homepage: 
-  head: bb8f302
+  head: e7f9686
   archived: false
   latestVersion: "v1.0.1"
   latestRelease: "v1.0.1"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:48:15Z
+  collectedAt: 2027-01-02T06:05:48Z
 timeline:
   created: 2025-11-25
-  lastCommit: 2026-12-31
+  lastCommit: 2027-01-02
   lastVersion: 2026-12-31
   lastRelease: 2026-12-31
   lastPrerelease: 
 popularity:
   star: 408
   watcher: 0
-  fork: 11
+  fork: 12
   release: 25
   contributor: 8
-  pullRequest: 133
+  pullRequest: 136
   issue: 18
 language:
   Go: 170184
@@ -29,63 +29,63 @@ language:
 totalBytes: 174138
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 2
-    mergedPR: 20
-    openPR: 2
+    mergedPR: 22
+    openPR: 3
     closedIssue: 0
     openIssue: 0
-    commit: 20
+    commit: 22
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 3
-    mergedPR: 36
-    openPR: 2
+    mergedPR: 38
+    openPR: 3
     closedIssue: 0
     openIssue: 1
-    commit: 36
+    commit: 38
   last90d:
-    since: 2026-10-03
-    release: 5
-    mergedPR: 43
-    openPR: 3
+    since: 2026-10-04
+    release: 4
+    mergedPR: 45
+    openPR: 4
     closedIssue: 1
     openIssue: 2
-    commit: 43
+    commit: 45
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 6
-    mergedPR: 65
-    openPR: 3
+    mergedPR: 67
+    openPR: 4
     closedIssue: 8
     openIssue: 2
-    commit: 77
+    commit: 79
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 11
-    mergedPR: 91
-    openPR: 3
+    mergedPR: 93
+    openPR: 4
     closedIssue: 11
     openIssue: 3
-    commit: 107
+    commit: 109
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 25
-    mergedPR: 120
-    openPR: 3
+    mergedPR: 122
+    openPR: 4
     closedIssue: 13
     openIssue: 5
-    commit: 300
+    commit: 302
 total:
   release: 25
-  mergedPR: 120
-  openPR: 3
+  mergedPR: 122
+  openPR: 4
   closedIssue: 13
   openIssue: 5
-  commit: 300
+  commit: 302
 ---
 path: /home/runner/.x-repo/github.com/kiki-ki/go-qo
-collectedAt: 2027-01-01T06:48:16Z
+collectedAt: 2027-01-02T06:05:49Z
 loc:
   Go:
     code: 5161
@@ -120,4 +120,4 @@ total:
 ---
 
 ---
-{"id":505614482,"author":{"login":"kiki-ki-release[bot]","id":375002210,"node_id":"BOT_kgDOFloUYg","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOQcx6484eIxCS","tag_name":"v1.0.1","target_commitish":"bb8f3022f8255a725c307eea5aa00af1dabc5e2d","name":"v1.0.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-31T16:51:56Z","updated_at":"2026-12-31T16:54:05Z","published_at":"2026-12-31T16:54:05Z","assets":[{"id":979168613,"node_id":"RA_kwDOQcx64846XO1l","name":"qo_1.0.1_checksums.txt","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":378,"digest":"sha256:8f6254856439d5b10c931370e8e7444f615aa651cad5cae24c358a5e80ce6a20","download_count":2,"created_at":"2026-12-31T16:53:56Z","updated_at":"2026-12-31T16:53:57Z"},{"id":979168443,"node_id":"RA_kwDOQcx64846XOy7","name":"qo_1.0.1_darwin_amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4457665,"digest":"sha256:3df34b7e073cdd9246a9d7c0a6032abb6a348406252fcbb3f7415f237f515ba3","download_count":3,"created_at":"2026-12-31T16:53:55Z","updated_at":"2026-12-31T16:53:56Z"},{"id":979168438,"node_id":"RA_kwDOQcx64846XOy2","name":"qo_1.0.1_darwin_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4190953,"digest":"sha256:4cacc56f1162f56eecccd6482e96b3973dfc54eff5b7550af3473da3251235b3","download_count":12,"created_at":"2026-12-31T16:53:55Z","updated_at":"2026-12-31T16:53:57Z"},{"id":979168442,"node_id":"RA_kwDOQcx64846XOy6","name":"qo_1.0.1_linux_amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4489177,"digest":"sha256:dcd11ddcdc9dcb711edff9a90907ad260463b0dfb5c876dfba89c61882a922f3","download_count":14,"created_at":"2026-12-31T16:53:55Z","updated_at":"2026-12-31T16:53:56Z"},{"id":979168439,"node_id":"RA_kwDOQcx64846XOy3","name":"qo_1.0.1_linux_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4121798,"digest":"sha256:2bbe32c4816cb1b86d91c440c35c371531a342aa90077ad3450dc8171e5c37f7","download_count":14,"created_at":"2026-12-31T16:53:55Z","updated_at":"2026-12-31T16:53:56Z"}],"body":"## [1.0.1](https://github.com/kiki-ki/go-qo/compare/v1.0.0...v1.0.1) (2026-12-31)\n\n\n### Bug Fixes\n\n* **output:** keep text that starts with a bracket ([#147](https://github.com/kiki-ki/go-qo/issues/147)) ([@juno-kyojin](https://github.com/juno-kyojin)) ([28874b2](https://github.com/kiki-ki/go-qo/commit/28874b29960ffd3ace8bcec237ecb5aa15f0e20b))\n* preserve JSON integers at the top of the int64 range ([#143](https://github.com/kiki-ki/go-qo/issues/143)) ([@draarivpatel-ui](https://github.com/draarivpatel-ui)) ([005d890](https://github.com/kiki-ki/go-qo/commit/005d890a40ce43797ab133249d9b9ba836357099))"}
+{"id":505614482,"author":{"login":"kiki-ki-release[bot]","id":375002210,"node_id":"BOT_kgDOFloUYg","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOQcx6484eIxCS","tag_name":"v1.0.1","target_commitish":"bb8f3022f8255a725c307eea5aa00af1dabc5e2d","name":"v1.0.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-31T16:51:56Z","updated_at":"2026-12-31T16:54:05Z","published_at":"2026-12-31T16:54:05Z","assets":[{"id":979168613,"node_id":"RA_kwDOQcx64846XO1l","name":"qo_1.0.1_checksums.txt","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":378,"digest":"sha256:8f6254856439d5b10c931370e8e7444f615aa651cad5cae24c358a5e80ce6a20","download_count":2,"created_at":"2026-12-31T16:53:56Z","updated_at":"2026-12-31T16:53:57Z"},{"id":979168443,"node_id":"RA_kwDOQcx64846XOy7","name":"qo_1.0.1_darwin_amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4457665,"digest":"sha256:3df34b7e073cdd9246a9d7c0a6032abb6a348406252fcbb3f7415f237f515ba3","download_count":11,"created_at":"2026-12-31T16:53:55Z","updated_at":"2026-12-31T16:53:56Z"},{"id":979168438,"node_id":"RA_kwDOQcx64846XOy2","name":"qo_1.0.1_darwin_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4190953,"digest":"sha256:4cacc56f1162f56eecccd6482e96b3973dfc54eff5b7550af3473da3251235b3","download_count":24,"created_at":"2026-12-31T16:53:55Z","updated_at":"2026-12-31T16:53:57Z"},{"id":979168442,"node_id":"RA_kwDOQcx64846XOy6","name":"qo_1.0.1_linux_amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4489177,"digest":"sha256:dcd11ddcdc9dcb711edff9a90907ad260463b0dfb5c876dfba89c61882a922f3","download_count":34,"created_at":"2026-12-31T16:53:55Z","updated_at":"2026-12-31T16:53:56Z"},{"id":979168439,"node_id":"RA_kwDOQcx64846XOy3","name":"qo_1.0.1_linux_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4121798,"digest":"sha256:2bbe32c4816cb1b86d91c440c35c371531a342aa90077ad3450dc8171e5c37f7","download_count":26,"created_at":"2026-12-31T16:53:55Z","updated_at":"2026-12-31T16:53:56Z"}],"body":"## [1.0.1](https://github.com/kiki-ki/go-qo/compare/v1.0.0...v1.0.1) (2026-12-31)\n\n\n### Bug Fixes\n\n* **output:** keep text that starts with a bracket ([#147](https://github.com/kiki-ki/go-qo/issues/147)) ([@juno-kyojin](https://github.com/juno-kyojin)) ([28874b2](https://github.com/kiki-ki/go-qo/commit/28874b29960ffd3ace8bcec237ecb5aa15f0e20b))\n* preserve JSON integers at the top of the int64 range ([#143](https://github.com/kiki-ki/go-qo/issues/143)) ([@draarivpatel-ui](https://github.com/draarivpatel-ui)) ([005d890](https://github.com/kiki-ki/go-qo/commit/005d890a40ce43797ab133249d9b9ba836357099))"}
